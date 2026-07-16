@@ -1,0 +1,1 @@
+# M365-License-Validation-Automation
